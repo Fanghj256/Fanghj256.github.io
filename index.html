@@ -4,30 +4,30 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>付浩杰 — 公共事务与 AI 工作流实践</title>
-  <meta name="description" content="付浩杰个人主页：复旦大学国际政治 2027 届，关注政府关系（GR）、公共关系（PR）与 AI 产品方向。含 4 段实习、42 页政策研究作品集与 5 个 GitHub 开源工作流项目。" />
+  <meta name="description" content="付浩杰个人主页：复旦大学国际政治 2027 届，关注政府关系（GR）、公共关系（PR）与 AI 产品方向。含 4 段实习、42 页政策研究作品集、脱敏版双简历 PDF 与 5 个 GitHub 开源工作流项目。" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <!-- Sticky Topbar -->
   <div class="topbar-wrap" id="topbarWrap">
     <header class="topbar">
-      <nav class="nav-left" aria-label="主导航">
+      <nav class="nav-left" aria-label="Primary Navigation">
         <a class="nav-brand" href="#top">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
             <line x1="6" y1="18" x2="18" y2="6" />
             <line x1="12" y1="18" x2="18" y2="12" />
           </svg>
-          <span>付浩杰</span>
+          <span id="uiBrand">付浩杰</span>
         </a>
-        <a class="nav-link active" href="#top">概览</a>
-        <a class="nav-link" href="#experience">实习经历</a>
-        <a class="nav-link" href="#works">代表作</a>
-        <a class="nav-link" href="#campus">校园与关于</a>
-        <a class="nav-link" href="#contact">联系</a>
+        <a class="nav-link active" href="#top" id="navOverview">概览</a>
+        <a class="nav-link" href="#experience" id="navExperience">实习经历</a>
+        <a class="nav-link" href="#works" id="navWorks">代表作</a>
+        <a class="nav-link" href="#campus" id="navCampus">校园与关于</a>
+        <a class="nav-link" href="#contact" id="navContact">联系</a>
       </nav>
 
       <div class="nav-right">
-        <div class="mode-switcher" role="tablist" aria-label="岗位视角切换">
+        <div class="mode-switcher" role="tablist" aria-label="Track view switcher">
           <button type="button" class="mode-btn active" data-mode="all" role="tab" aria-selected="true">综合</button>
           <button type="button" class="mode-btn" data-mode="gr" role="tab" aria-selected="false">GR / PR</button>
           <button type="button" class="mode-btn" data-mode="ai" role="tab" aria-selected="false">AI 产品</button>
@@ -35,14 +35,16 @@
 
         <span class="nav-divider" aria-hidden="true"></span>
 
-        <a class="gh-stat" href="https://github.com/Fanghj256" target="_blank" rel="noopener" aria-label="访问 GitHub">
+        <a class="gh-stat" href="https://github.com/Fanghj256" target="_blank" rel="noopener" aria-label="GitHub">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1-.02-1.96-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
           </svg>
-          <span>5 公开库</span>
+          <span id="uiGhRepos">5 公开库</span>
         </a>
 
-        <button type="button" class="icon-btn" id="themeToggle" aria-label="切换亮色或暗色主题" title="切换亮/暗主题">
+        <button type="button" class="lang-btn" id="langToggle" aria-label="Switch language">EN</button>
+
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="切换亮/暗主题">
           <svg id="iconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
           </svg>
@@ -53,10 +55,10 @@
           </svg>
         </button>
 
-        <button type="button" class="btn-top-primary" data-copy-email>复制邮箱</button>
+        <button type="button" class="btn-top-primary" data-copy-email id="uiCopyEmailTop">复制邮箱</button>
 
         <a class="nav-avatar" href="#campus" title="付浩杰">
-          <img src="assets/avatar.jpg" alt="付浩杰头像" />
+          <img src="assets/avatar.jpg" alt="Avatar" />
         </a>
       </div>
     </header>
@@ -65,26 +67,21 @@
   <!-- Centered Hero -->
   <section class="hero" id="top">
     <div class="mobile-mode-bar">
-      <div class="mode-switcher" role="tablist" aria-label="移动端岗位视角切换">
+      <div class="mode-switcher" role="tablist" aria-label="Mobile track switcher">
         <button type="button" class="mode-btn active" data-mode="all" role="tab" aria-selected="true">综合</button>
         <button type="button" class="mode-btn" data-mode="gr" role="tab" aria-selected="false">GR / PR</button>
         <button type="button" class="mode-btn" data-mode="ai" role="tab" aria-selected="false">AI 产品</button>
       </div>
     </div>
 
-    <a class="announcement-pill" id="heroPill" href="#exp-moushen">上海眸深智能 · 运营部实习中（主责项目申报线） →</a>
+    <a class="announcement-pill" id="heroPill" href="#exp-moushen">上海眸深智能 · 运营部实习中（项目申报与政策监测） →</a>
     <h1 id="heroTitle">公共事务与 AI 工作流实践</h1>
-    <p id="heroSub">
-      付浩杰，复旦大学国际政治 2027 届。4 段政务机关、金融基础设施平台与具身智能初创实习，擅长梳理政策口径与业务流程，并借助 AI 编程将高频工作沉淀为开源工具。
-    </p>
-    <div class="hero-actions">
-      <a class="pill-primary" href="#works">浏览代表作</a>
-      <button type="button" class="pill-secondary" id="copyTrackUrl">复制当前视角链接</button>
-    </div>
+    <p id="heroSub"></p>
+    <div class="hero-actions" id="heroActions"></div>
   </section>
 
   <!-- 4-Column Above-the-fold Showcase -->
-  <section class="showcase-section" aria-label="个人档案总览">
+  <section class="showcase-section" aria-label="Overview Showcase">
     <div class="container">
       <div class="showcase-grid">
         <!-- Column 1: Clean Typographic Profile + 4 Internships -->
@@ -92,47 +89,43 @@
           <section class="card">
             <div class="profile-top">
               <div class="profile-name-row">
-                <span class="profile-name">付浩杰</span>
-                <span class="profile-en">Fu Haojie</span>
+                <span class="profile-name" id="uiProfileName">付浩杰</span>
+                <span class="profile-en" id="uiProfileEn">Fu Haojie</span>
               </div>
-              <div class="profile-school">复旦大学 · 国际关系与公共事务学院</div>
-              <div class="profile-edu-meta">国际政治 · 2027 届 · GPA 3.52 / 4.00</div>
+              <div class="profile-school" id="uiProfileSchool">复旦大学 · 国际关系与公共事务学院</div>
+              <div class="profile-edu-meta" id="uiProfileEduMeta">国际政治 · 2027 届 · GPA 3.52 / 4.00</div>
             </div>
 
-            <div class="badge-row">
-              <span class="badge-dark">GR / PR</span>
-              <span class="badge-light">AI 产品</span>
-              <span class="badge-light">上海 · CET-6</span>
-            </div>
+            <div class="badge-row" id="uiProfileBadges"></div>
 
             <div class="exp-mini-list" id="miniExpList"></div>
           </section>
 
           <div class="split-mini">
             <a class="mini-card" href="#campus">
-              <div class="mini-label">校园实践</div>
+              <div class="mini-label" id="uiMiniCampusLabel">校园实践</div>
               <div class="mini-list">
                 <div class="mini-item">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-                  <span>阜小复核心成员</span>
+                  <span id="uiMiniCampus1">阜小复核心成员</span>
                 </div>
                 <div class="mini-item">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
-                  <span>复旦电竞社社长</span>
+                  <span id="uiMiniCampus2">复旦电竞社社长</span>
                 </div>
               </div>
             </a>
 
             <a class="mini-card" href="#campus">
-              <div class="mini-label">日常与兴趣</div>
+              <div class="mini-label" id="uiMiniLifeLabel">日常与兴趣</div>
               <div class="mini-list">
                 <div class="mini-item">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-                  <span>长跑 · 游泳</span>
+                  <span id="uiMiniLife1">长跑 · 游泳</span>
                 </div>
                 <div class="mini-item">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/></svg>
-                  <span>旅游 · 策略攻略</span>
+                  <span id="uiMiniLife2">旅游 · 策略攻略</span>
                 </div>
               </div>
             </a>
@@ -141,55 +134,55 @@
 
         <!-- Column 2: Monochrome Output Density Chart -->
         <section class="card">
-          <div class="card-title">项目与归档产出</div>
-          <div class="card-sub">可核查的文档、政策与工具交付记录</div>
+          <div class="card-title" id="uiChartTitle">项目与归档产出</div>
+          <div class="card-sub" id="uiChartSub">可核查的文档、政策与工具交付记录</div>
 
-          <div class="bars-area" id="chartBars" aria-label="核心交付量化对比"></div>
+          <div class="bars-area" id="chartBars" aria-label="Output metrics"></div>
 
           <div class="metric-pair">
             <div class="metric-box">
-              <div class="metric-kicker">政策研究作品集</div>
-              <div class="metric-val">42 页</div>
-              <div class="metric-note">57 来源 · 3 处纠偏</div>
+              <div class="metric-kicker" id="uiMetric1Kicker">政策研究作品集</div>
+              <div class="metric-val" id="uiMetric1Val">42 页</div>
+              <div class="metric-note" id="uiMetric1Note">57 来源 · 3 处纠偏</div>
             </div>
             <div class="metric-box">
-              <div class="metric-kicker">GitHub 开源</div>
-              <div class="metric-val">5 个仓库</div>
-              <div class="metric-note">Python / Workflow</div>
+              <div class="metric-kicker" id="uiMetric2Kicker">GitHub 开源</div>
+              <div class="metric-val" id="uiMetric2Val">5 个仓库</div>
+              <div class="metric-note" id="uiMetric2Note">Python / Workflow</div>
             </div>
           </div>
 
-          <a class="btn-full-dark" href="#experience">查看完整 4 段实习详情</a>
+          <a class="btn-full-dark" href="#experience" id="uiChartCta">查看完整 4 段实习详情</a>
         </section>
 
         <!-- Column 3: Interactive Selected Works -->
         <section class="card">
-          <div class="card-title">精选代表作</div>
-          <div class="card-sub">点击任意一项，展开背景、方法与踩坑复盘。</div>
+          <div class="card-title" id="uiWorksMiniTitle">精选代表作</div>
+          <div class="card-sub" id="uiWorksMiniSub">点击任意一项，展开背景、方法与踩坑复盘。</div>
 
           <div class="works-mini-list" id="miniWorksList"></div>
 
-          <a class="btn-full-outline" href="#works">查看全部作品与开源仓库</a>
+          <a class="btn-full-outline" href="#works" id="uiWorksMiniCta">查看全部作品与开源仓库</a>
         </section>
 
         <!-- Column 4: Real Portfolio QR + Direct Contact -->
         <div class="col-stack">
           <section class="card qr-card">
             <div class="qr-frame">
-              <img src="assets/portfolio-qr.png" alt="42 页政策研究公开作品集二维码" />
+              <img src="assets/portfolio-qr.png" alt="42-Page Policy Research Portfolio QR" />
             </div>
-            <div class="qr-title">扫码查看 42 页公开作品集</div>
-            <p class="qr-desc">飞书公开文档直达，含 32 页研究报告、3 期政策简报与公开数据核实记录。</p>
+            <div class="qr-title" id="uiQrTitle">扫码查看 42 页公开作品集</div>
+            <p class="qr-desc" id="uiQrDesc">飞书公开文档直达，含 32 页研究报告、3 期政策简报与公开数据核实记录。</p>
             <div class="btn-stack">
-              <button type="button" class="btn-full-dark" data-copy-email>复制复旦邮箱</button>
-              <a class="btn-full-outline" href="https://lcncdi1rsk7y.feishu.cn/docx/VsqidTpInojAlxxDD62cbp5Dnoh" target="_blank" rel="noopener">在线打开飞书作品集 ↗</a>
+              <button type="button" class="btn-full-dark" data-copy-email id="uiQrCopyEmail">复制复旦邮箱</button>
+              <a class="btn-full-outline" href="https://lcncdi1rsk7y.feishu.cn/docx/VsqidTpInojAlxxDD62cbp5Dnoh" target="_blank" rel="noopener" id="uiQrOpenFeishu">在线打开飞书作品集 ↗</a>
             </div>
           </section>
 
           <a class="card campus-preview-card" href="#campus">
             <div>
-              <div class="card-title" style="font-size: 14.5px;">阜小复校地实践（团队）</div>
-              <div class="card-sub" style="font-size: 12.5px;">核心成员 · 团队获光华杯三等奖、6 次校级优秀结项，累计服务 8,000+ 学生。</div>
+              <div class="card-title" style="font-size: 14.5px;" id="uiFuxiaofuTitle">阜小复校地实践（团队）</div>
+              <div class="card-sub" style="font-size: 12.5px;" id="uiFuxiaofuDesc">核心成员 · 团队获光华杯三等奖、6 次校级优秀结项，累计服务 8,000+ 学生。</div>
             </div>
             <span class="icon-circle" aria-hidden="true">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
@@ -205,8 +198,8 @@
     <div class="container-narrow">
       <div class="section-header">
         <div>
-          <div class="section-eyebrow">01 / EXPERIENCE</div>
-          <h2 class="section-title">实习经历</h2>
+          <div class="section-eyebrow" id="uiSecExpEyebrow">01 / EXPERIENCE</div>
+          <h2 class="section-title" id="uiSecExpTitle">实习经历</h2>
           <p class="section-desc" id="expSectionDesc"></p>
         </div>
       </div>
@@ -220,8 +213,8 @@
     <div class="container-narrow">
       <div class="section-header">
         <div>
-          <div class="section-eyebrow">02 / SELECTED WORKS &amp; OPEN SOURCE</div>
-          <h2 class="section-title">代表作与开源项目</h2>
+          <div class="section-eyebrow" id="uiSecWorksEyebrow">02 / SELECTED WORKS &amp; OPEN SOURCE</div>
+          <h2 class="section-title" id="uiSecWorksTitle">代表作与开源项目</h2>
           <p class="section-desc" id="worksSectionDesc"></p>
         </div>
       </div>
@@ -230,7 +223,7 @@
 
       <div class="more-repos-block">
         <div class="more-repos-head">
-          <span>更多 GitHub 公开仓库</span>
+          <span id="uiMoreReposTitle">更多 GitHub 公开仓库（点击可看设计与实验复盘）</span>
           <a class="more-repos-link" href="https://github.com/Fanghj256" target="_blank" rel="noopener">github.com/Fanghj256 ↗</a>
         </div>
         <div class="more-repos-grid" id="moreReposGrid"></div>
@@ -243,9 +236,9 @@
     <div class="container-narrow">
       <div class="section-header">
         <div>
-          <div class="section-eyebrow">03 / CAMPUS &amp; BEYOND</div>
-          <h2 class="section-title">校园实践与个人侧面</h2>
-          <p class="section-desc">校地实践、社团组织与田野调研记录；团队荣誉均按团队口径如实标注。</p>
+          <div class="section-eyebrow" id="uiSecCampusEyebrow">03 / CAMPUS &amp; BEYOND</div>
+          <h2 class="section-title" id="uiSecCampusTitle">校园实践与个人侧面</h2>
+          <p class="section-desc" id="uiSecCampusDesc"></p>
         </div>
       </div>
 
@@ -253,14 +246,14 @@
 
       <div class="about-strip">
         <div class="about-box">
-          <div class="about-box-title">常用工具与工作栈</div>
+          <div class="about-box-title" id="uiToolsTitle">常用工具与工作栈</div>
           <div class="pill-list" id="toolsList"></div>
         </div>
         <div class="about-box">
-          <div class="about-box-title">教育背景与日常兴趣</div>
+          <div class="about-box-title" id="uiEduTitle">教育背景与日常兴趣</div>
           <div class="edu-lines">
-            <div><strong>复旦大学</strong> · 国际关系与公共事务学院 · 国际政治（2023.09 – 2027.06）</div>
-            <div>GPA 3.52 / 4.00 · CET-6 · 《国际法》《外交学》《当代中国对外关系》等核心课程获 A-</div>
+            <div id="uiEduLine1"></div>
+            <div id="uiEduLine2"></div>
           </div>
           <div class="pill-list" id="interestsList" style="margin-top: 12px;"></div>
         </div>
@@ -273,24 +266,18 @@
     <div class="container-narrow">
       <div class="contact-panel">
         <div>
-          <h2>欢迎交流 GR、PR 或 AI 产品机会</h2>
-          <p>
-            现居上海，可随时沟通 2027 届实习与校招机会。为保护隐私，本页不公开手机号；如需完整版单页简历 PDF 或微信沟通，欢迎直接邮件联系。
-          </p>
+          <h2 id="uiContactTitle">欢迎交流 GR、PR 或 AI 产品机会</h2>
+          <p id="uiContactDesc"></p>
         </div>
-        <div class="contact-actions">
-          <button type="button" class="pill-primary" data-copy-email>复制邮箱：23307090032@m.fudan.edu.cn</button>
-          <a class="pill-secondary" href="https://github.com/Fanghj256" target="_blank" rel="noopener">GitHub ↗</a>
-          <a class="pill-secondary" href="https://lcncdi1rsk7y.feishu.cn/docx/VsqidTpInojAlxxDD62cbp5Dnoh" target="_blank" rel="noopener">飞书作品集 ↗</a>
-        </div>
+        <div class="contact-actions" id="contactActions"></div>
       </div>
 
       <footer class="site-footer">
-        <span>© 2026 付浩杰 · 所有经历数字与口径均可核查</span>
+        <span id="uiFooterLeft">© 2026 付浩杰 · 所有经历数字与口径均可核查</span>
         <div class="footer-links">
-          <button type="button" data-copy-email>复旦邮箱</button>
+          <button type="button" data-copy-email id="uiFooterEmail">复旦邮箱</button>
           <a href="https://github.com/Fanghj256" target="_blank" rel="noopener">GitHub</a>
-          <a href="#top">回到顶部 ↑</a>
+          <a href="#top" id="uiFooterTop">回到顶部 ↑</a>
         </div>
       </footer>
     </div>
@@ -304,7 +291,7 @@
           <div class="dialog-kicker" id="dialogKicker"></div>
           <h3 class="dialog-title" id="dialogTitle"></h3>
         </div>
-        <button type="button" class="dialog-close" id="dialogCloseBtn" aria-label="关闭弹窗">
+        <button type="button" class="dialog-close" id="dialogCloseBtn" aria-label="Close dialog">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
         </button>
       </div>
@@ -313,17 +300,17 @@
         <div class="dialog-metrics" id="dialogMetrics"></div>
 
         <div>
-          <div class="dialog-section-label">问题背景</div>
+          <div class="dialog-section-label" id="uiDialogBg">问题背景</div>
           <p class="dialog-text" id="dialogBackground"></p>
         </div>
 
         <div>
-          <div class="dialog-section-label">具体做法与交付</div>
+          <div class="dialog-section-label" id="uiDialogActions">具体做法与交付</div>
           <ul class="dialog-list" id="dialogActions"></ul>
         </div>
 
         <div>
-          <div class="dialog-section-label">踩坑复盘与核实细节</div>
+          <div class="dialog-section-label" id="uiDialogPitfalls">踩坑复盘与核实细节</div>
           <ul class="dialog-list" id="dialogPitfalls"></ul>
         </div>
 

@@ -209,6 +209,24 @@ a:focus-visible {
   color: var(--ink);
 }
 
+.lang-btn {
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 8px;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-2);
+  background: var(--muted-bg);
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.lang-btn:hover {
+  background: var(--muted-hover);
+  color: var(--ink);
+}
+
 .gh-stat {
   display: inline-flex;
   align-items: center;
@@ -1082,6 +1100,8 @@ a:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 6px;
+  width: 100%;
+  text-align: left;
   transition: background-color 0.15s ease, box-shadow 0.15s ease;
 }
 
